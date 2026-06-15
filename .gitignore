@@ -1,0 +1,37 @@
+# 编译产物
+build/
+*.exe
+*.o
+*.obj
+*.dll
+*.so
+*.a
+
+# CMake 生成文件
+CMakeCache.txt
+CMakeFiles/
+Makefile
+*.cmake
+*.rsp
+*.d
+
+# Qt 生成文件
+moc_*.cpp
+moc_*.cpp.d
+qrc_*.cpp
+ui_*.h
+*_autogen/
+
+# 日志和临时文件
+*.log
+*.tmp
+.DS_Store
+progress.marks
+
+# 数据库数据
+*.sql
+/tmp/
+
+# 配置文件
+*.ini
+*.conf
